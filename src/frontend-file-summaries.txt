@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the Hello World page with a gradient background and footer.",
+  "frontend/src/components/HelloWorld.tsx": "Central component displaying the \"Hello, World!\" message with animated text, icon, and decorative badges.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and caffeine.ai attribution link.",
+  "frontend/src/index.css": "Global styles with custom OKLCH color system featuring purple/blue gradient theme and custom animation utilities.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for React Query hooks (not needed for this static application)."
+}
